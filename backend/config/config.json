@@ -1,0 +1,26 @@
+{
+  "development": {
+    "username": "postgres",
+    "password": "VOTRE_MOT_DE_PASSE",
+    "database": "plateforme_films",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  },
+  "test": {
+    "username": "postgres",
+    "password": "asma",
+    "database": "plateforme_film_test",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  },
+  "production": {
+    "use_env_variable": "DATABASE_URL",
+    "dialect": "postgres",
+    "dialectOptions": {
+      "ssl": {
+        "require": true,
+        "rejectUnauthorized": false
+      }
+    }
+  }
+}
